@@ -9,5 +9,6 @@ public class Responses {
     private double distance;  // meters
     private double duration;  // seconds
     private String geometry;  // encoded polyline from ORS
+    public static Object segments;
 
 }

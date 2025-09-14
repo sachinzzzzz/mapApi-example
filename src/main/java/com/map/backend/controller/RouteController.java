@@ -9,7 +9,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-@RequestMapping("/api/routes")
+@RequestMapping("/api")
 public class RouteController {
 
     private final RouteService routeService;
@@ -18,7 +18,7 @@ public class RouteController {
         this.routeService = routeService;
     }
 
-    @PostMapping
+    @PostMapping("/routes")
     public Responses getRoute(@RequestBody Requests request) {
         return routeService.getRoute(request);
     }
